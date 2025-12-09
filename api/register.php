@@ -71,8 +71,10 @@ try {
     echo json_encode([
         "success" => true,
         "message" => "Registration successful",
-        "role" => $userRole,
-        "userId" => $userId
+        "userId" => $userId,
+        "username" => $username,
+        "email" => $email,
+        "role" => $userRole
     ]);
 } catch (PDOException $e) {
     // Check if it's a duplicate entry error
