@@ -11,10 +11,10 @@ import {
   ChevronLeft,
   ChevronRight,
   LogOut,
-  Plane,
   Bell,
   Search,
 } from "lucide-react";
+import logoImage from "@/assets/tixr-logo.png";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
@@ -69,10 +69,8 @@ export function AdminLayout({ children }: { children?: React.ReactNode }) {
         <div className="h-16 flex items-center justify-between px-4 border-b border-sidebar-border">
           {!collapsed && (
             <Link to="/admin/dashboard" className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-gradient-hero flex items-center justify-center">
-                <Plane className="w-4 h-4 text-primary-foreground" />
-              </div>
-              <span className="font-display text-lg font-bold text-sidebar-foreground">
+              <img src={logoImage} alt="TIXR" className="h-10 w-auto" />
+              <span className="text-lg ml-2 uppercase font-sans font-bold text-sidebar-foreground">
                 Admin
               </span>
             </Link>

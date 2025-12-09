@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { useState } from "react";
-import { Menu, X, User, Bell, Plane, LogOut } from "lucide-react";
+import { Menu, X, User, Bell, LogOut } from "lucide-react";
+import logoImage from "@/assets/tixr-logo.png";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useAuth } from "@/context/AuthContext";
@@ -44,12 +45,7 @@ export function Navbar({ onSignInClick }: NavbarProps) {
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-full bg-gradient-hero flex items-center justify-center">
-              <Plane className="w-5 h-5 text-primary-foreground" />
-            </div>
-            <span className="font-display text-xl font-bold text-foreground">
-              TIXR
-            </span>
+            <img src={logoImage} alt="TIXR" className="h-16 w-auto border border-black" />
           </Link>
 
           {/* Desktop Navigation */}

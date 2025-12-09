@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { Plane, Mail, Lock, Eye, EyeOff, Shield } from "lucide-react";
+import { Mail, Lock, Eye, EyeOff, Shield } from "lucide-react";
+import logoImage from "@/assets/tixr-logo.png";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -64,13 +65,8 @@ export default function AdminLogin() {
       </p>
       <div className="w-full max-w-md">
         {/* Logo */}
-        <div className="flex items-center justify-center gap-2 mb-8">
-          <div className="w-12 h-12 rounded-xl bg-gradient-hero flex items-center justify-center">
-            <Plane className="w-6 h-6 text-primary-foreground" />
-          </div>
-          <span className="font-display text-2xl font-bold text-sidebar-foreground">
-            TIXR
-          </span>
+        <div className="flex items-center justify-center mb-8">
+          <img src={logoImage} alt="TIXR" className="h-16 w-auto" />
         </div>
 
         <Card className="border-sidebar-border bg-sidebar-accent">

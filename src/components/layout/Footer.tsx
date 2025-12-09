@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
-import { Plane, Facebook, Twitter, Instagram, Youtube, Mail, Phone, MapPin } from "lucide-react";
+import { Facebook, Twitter, Instagram, Youtube, Mail, Phone, MapPin } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
+import logoImage from "@/assets/tixr-logo.png";
 
 const footerLinks = {
   account: [
@@ -61,10 +62,7 @@ export function Footer() {
             {/* Brand */}
             <div className="lg:col-span-2">
               <Link to="/" className="flex items-center gap-2 mb-6">
-                <div className="w-10 h-10 rounded-full bg-gradient-hero flex items-center justify-center">
-                  <Plane className="w-5 h-5 text-primary-foreground" />
-                </div>
-                <span className="font-display text-xl font-bold">TIXR</span>
+                <img src={logoImage} alt="TIXR" className="h-12 w-auto" />
               </Link>
               <p className="text-primary-foreground/70 mb-6 max-w-sm">
                 Discover the world's most breathtaking destinations. From luxury resorts to unique stays, your perfect getaway awaits.
